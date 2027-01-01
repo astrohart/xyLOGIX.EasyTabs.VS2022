@@ -24,7 +24,7 @@
     <ErrorReport>prompt</ErrorReport>
     <WarningLevel>4</WarningLevel>
     <DocumentationFile>bin\Debug\xyLOGIX.EasyTabs.xml</DocumentationFile>
-    <NoWarn>1591, 1587, 1580, 1584</NoWarn>
+    <NoWarn>CS1591;CS1587;CS1580;CS1584;IDE0051</NoWarn>
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
     <PlatformTarget>AnyCPU</PlatformTarget>
@@ -35,7 +35,7 @@
     <ErrorReport>prompt</ErrorReport>
     <WarningLevel>4</WarningLevel>
     <DocumentationFile>bin\Release\xyLOGIX.EasyTabs.xml</DocumentationFile>
-    <NoWarn>1591, 1587, 1580, 1584</NoWarn>
+    <NoWarn>CS1591;CS1587;CS1580;CS1584;IDE0051</NoWarn>
   </PropertyGroup>
   <PropertyGroup>
     <SignAssembly>true</SignAssembly>
